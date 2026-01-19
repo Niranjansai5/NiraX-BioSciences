@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NiraX BioSciences</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0E0F11;
+      --text: #F5F5F2;
+      --muted: #9A9A9A;
+      --accent: #B8A36A;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-weight: 300;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 120px 24px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 400;
+      letter-spacing: 0.5px;
+    }
+
+    h1 {
+      font-size: 64px;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 36px;
+      margin-bottom: 24px;
+    }
+
+    h3 {
+      font-size: 26px;
+      margin-bottom: 12px;
+    }
+
+    p {
+      max-width: 720px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .subtitle {
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+
+    .buttons {
+      margin-top: 32px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      margin-right: 12px;
+      border: 1px solid var(--accent);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 14px;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--accent);
+      color: #000;
+    }
+
+    .divider {
+      width: 100%;
+      height: 1px;
+      background-color: var(--accent);
+      margin: 80px 0;
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 44px;
+      }
+
+      .container {
+        padding: 80px 20px;
+      }
+
+      footer {
+        flex-direction: column;
+        gap: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section class="container hero">
+    <h1>NiraX BioSciences</h1>
+    <div class="subtitle">Premium Botanical Extracts</div>
+    <p>Ashwagandha and Tulsi extracts developed for modern formulations.</p>
+
+    <div class="buttons">
+      <a href="https://wa.me/91XXXXXXXXXX" class="btn">WhatsApp Inquiry</a>
+      <a href="mailto:info@niraxbiosciences.com" class="btn">Contact</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="container">
+    <h2>Rooted in science. Designed for global standards.</h2>
+    <p>
+      NiraX BioSciences is an early-stage botanical extracts company focused on
+      high-purity plant extracts with an emphasis on consistency, quality,
+      and responsible sourcing.
+    </p>
+  </section>
+
+  <!-- CORE EXTRACTS -->
+  <section class="container">
+    <h2>Core Extracts</h2>
+    <p>Ashwagandha Root Extract<br/>Tulsi Leaf Extract</p>
+    <p class="muted">Specifications and documentation available on request.</p>
+  </section>
+
+  <!-- PRODUCT DETAILS -->
+  <section class="container">
+    <h3>Ashwagandha Root Extract</h3>
+    <p><em>Withania somnifera</em></p>
+    <p>
+      Plant part — Root<br/>
+      Form — Extract powder<br/>
+      Standardization — On request<br/>
+      Applications — Nutraceutical and wellness formulations
+    </p>
+
+    <div class="divider"></div>
+
+    <h3>Tulsi Leaf Extract</h3>
+    <p><em>Ocimum sanctum</em></p>
+    <p>
+      Plant part — Leaf<br/>
+      Form — Extract powder<br/>
+      Applications — Functional and herbal formulations
+    </p>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="container">
+    <h2>Contact</h2>
+    <p>
+      NiraX BioSciences<br/>
+      India
+    </p>
+    <p>
+      info@niraxbiosciences.com<br/>
+      +91 XXXXXXXXXX
+    </p>
+
+    <a href="https://wa.me/91XXXXXXXXXX" class="btn">Chat on WhatsApp</a>
+  </section>
+
+  <!-- FOOTER -->
+  <section class="container">
+    <footer>
+      <div>© NiraX BioSciences</div>
+      <div>WhatsApp · Email</div>
+    </footer>
+  </section>
+
+</body>
+</html>
